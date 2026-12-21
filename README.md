@@ -61,3 +61,7 @@ populated, so adding a new algorithm doesn't require any visualizer changes
 — write a generator, register it in `src/algorithms/__init__.py` and
 `ALGO_FUNCS` in `src/visualizer/app.py`, and add it to the sidebar list in
 `src/visualizer/ui.py`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
